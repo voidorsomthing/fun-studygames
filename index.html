@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Game Hub</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .game-container {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 10px;
+    }
+    .game-slot {
+      flex: 1 1 calc(33% - 20px);
+      background: #111;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+    .game-slot h3 {
+      margin: 5px 0;
+      padding: 5px;
+      background: #222;
+    }
+    .game-slot iframe {
+      flex: 1;
+      width: 100%;
+      border: none;
+    }
+    @media (max-width: 800px) {
+      .game-slot {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>🎮 My Game Hub 🎮</header>
+
+  <div class="game-container">
+    <!-- Game 1 -->
+    <div class="game-slot">
+      <h3>Crazy Cattle 3D</h3>
+      <iframe src="crazy-cattle-3d/index.html" allowfullscreen></iframe>
+    </div>
+
+    <!-- Game 2 -->
+    <div class="game-slot">
+      <h3>Game 2</h3>
+      <iframe src="game2/index.html" allowfullscreen></iframe>
+    </div>
+
+    <!-- Game 3 -->
+    <div class="game-slot">
+      <h3>Game 3</h3>
+      <iframe src="game3/index.html" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</body>
+</html>
